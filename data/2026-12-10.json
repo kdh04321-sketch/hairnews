@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-10",
+ "updated": "2026-12-10T19:11+09:00",
+ "total": 40,
+ "categories": [
+  {
+   "id": "kr-news",
+   "name": "국내 헤어 뉴스",
+   "items": [
+    {
+     "title": "'싱글맘' 이지현, 미용실 이직하자마자..\"연말까지 예약 불가, 인기에 감사\"",
+     "source": "스포츠조선",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjRHQUc0NnEzczE3dlg1cW1pMEVYT2w0UFFxZmd4XzdDSlcwSFNkNU16WnpuTUUxVnl5M1JBSG80SWNEeVB2Mm9Cd1FjdU90dVpkZGZUY29PVFFEamJBb0w5bktLeG1hLW5qcUFqdUhkekU3bkFpekFUOF9ieEtROU5rMkY?oc=5",
+     "published": "2026-12-10T18:33+09:00"
+    },
+    {
+     "title": "헤어지면",
+     "source": "네이트 판",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvblM0SWZEamFoTWoxYVhOV1I4MHhTX1BReHR2YmozQU5KRnJHMWRtMlRPVW8yMHZPRmZ3TG5VVndBWThsTk5jcGI5Wnk?oc=5",
+     "published": "2026-12-10T17:28+09:00"
+    },
+    {
+     "title": "4만원대부터 21만원대까지…헤어드라이어 성능 제각각",
+     "source": "컨슈머타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tbm04RnR6UWVQSnVreDZlVnRlaExSU2k5Z2J4aWlycU9kamlUVnNOOEJ5WWgzeWlhd2F3S002UkZQVFlOU2hsNmtQSjVSMThKWG5hTHE5UndmRUZpdEdOc2haYjI3Z1ZULWc?oc=5",
+     "published": "2026-12-10T17:19+09:00"
+    },
+    {
+     "title": "만취해 이발 거부당하자 미용실서 행패…40대 징역 1년",
+     "source": "경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQzJsOHc3ZkhzMC1Hdm9CbnoxQTN6RHlmNUZyU2tGSGdzemJTSHMzRFNMLTBvUzNWazB0ZERDMjFaYkFCUjByQVNmX0sxblpwdFNlOUR5eWpkUQ?oc=5",
+     "published": "2026-12-10T16:27+09:00"
+    },
+    {
+     "title": "술 취해 미용실서 이발 거부당하자 행패·자해…징역 1년",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EM3BPdTBqMVdjWEJjS3lFRTRuLXdRN3E2ckZSWjZDckNkU3E4RmdQZWMwZE90V3VFMVRJM0V5QnZUX21XOWhuSndwWFcxVFpLdnBJcXNqdFQ3ZTTSAWBBVV95cUxPOXk2aU9kZ3Z6QzNLQjJvbExtdmU0bklaY2ZkQTI3QS0xQnE5bkZiTm9zY09CMDZqdkpqYUh5ak01YkFCUG5pbXd2LWZSWWg0WmhENzdDUFd3dXBqSjMwLVE?oc=5",
+     "published": "2026-12-10T16:07+09:00"
+    },
+    {
+     "title": "건조 속도부터 소음까지…헤어드라이어 성능 천차만별",
+     "source": "세계비즈",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TQ21DUEtzM184a19OdzNuSF9wWU1DbGJhdlBwUDZKZjZ0S3BTRUJPRndVcDl4akRpVHJETmRtd3pfOXN3Y0QyV3RoYnJyT3JxUG9oZjJJRVQxa2lT?oc=5",
+     "published": "2026-12-10T15:43+09:00"
+    },
+    {
+     "title": "BLDC 헤어드라이어 10종 열풍온도·가격 천차만별…소비자원 \"모발 상태 맞춰 골라야\"",
+     "source": "이슈에디코",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BTXhLcGNWdzBCZUk3VDFjOG10bXBWZkd4M0NfTjZ3SlRZQmxXaFl5SV9hcWRid3IxMDFmeGl0Smh6RkZkUlFyd0d4d2FFMGhFWEdNbTBCLWk3a3JpSkhPZE0yRHQtdw?oc=5",
+     "published": "2026-12-10T15:33+09:00"
+    },
+    {
+     "title": "서울시, '서울향' 담은 헤어케어 '서울 에디션' 출시",
+     "source": "딜라이브뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ME84dGpBcmc5bmZWbXQxVm0wN0YtQ3RydklGbG4tODRVdW5obGJmNjVKZVBudjdlWHA0bHJWWTl5UGhpMl95Q3hlOVRfRVVlajJSdmxpQV9rQ2lYbWZaQy1jUlZEdw?oc=5",
+     "published": "2026-12-10T15:29+09:00"
+    },
+    {
+     "title": "\"헤어드라이어 10종 비교해보니…열풍 온도 최대 33도 차이\"",
+     "source": "SBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10anJENnhrLUdGcmZFcVN3a2dpRTZJMzRpNUFDU2phWHhrZmxNbjZ3aXFQNXBuNGJyaHR2c2g1VmhlaklCMnlvQWo2WjltcjJhVUV3ekZtdFA3OTNWMWFqWGJjanhWdFZoSXc?oc=5",
+     "published": "2026-12-10T15:20+09:00"
+    },
+    {
+     "title": "미용실 원장 김기수, 예뻐진 외모로 “쉬고 싶다” 토로→걱정 쇄도에 “기술로 사랑받겠다”",
+     "source": "뉴스엔",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oQkpRUkd3S2lrUFdVY2R3VWs2RF8wNEJKZE1LTk5UZnJIWXd1QzNxN2d5Z1JwbFBOWFEzX2Q3eEFwMjRueUpuM2tpT3RHS3g0cVlJbXJpeWdvcjJLbnpwZ3RPUUplN1JQT1dmdjljTmU4YjRkY3Zpbm1QSQ?oc=5",
+     "published": "2026-12-10T14:33+09:00"
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "name": "해외 헤어 뉴스",
+   "items": [
+    {
+     "title": "Mamdani: NYPD classifies nail salon attack as hate crime",
+     "source": "upi",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3RmT3hQMEo1OGRvSkFhQWI2cTB2NUNnemZ5UmszZzdfRUNOY2thQ0NncFRhVjZKa0lRYTl6enprQ0ZEaGxOcEdOWXhiVTE4Mk53REF5ZzFORzZYRGxiRlF0b3RjajlOSzlMLXFXUFpMRWVqb3lEMXowXzQxSWFEOXdDajg4MjVLQUdSMjdtLTJaV2FtclJYdFVR0gGfAUFVX3lxTFBwSFBwWUxpY19KVWc3V2FGTTFjbkU5THpvYnU0N1liUEZCVnNoNU13THRubGV0UUFPenFXYkkySktHUmJUeEtTUEpkUjRsdjcybWtObkFySHhSWXNfM1R1RnZnV1k4YkhlS3JxeWxpVG96bnpsSXdaUThlVWF3c19vLXNEb0pHXzkxR1JxNmhPNGdSSWhPSVQzRXRXZFJpUQ?oc=5",
+     "published": "2026-12-10T17:59+09:00"
+    },
+    {
+     "title": "Dermatologist explains hair loss in men can be early sign of hormonal imbalance and nutritional deficiency | Health",
+     "source": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUk5ZZm8wRE1hS0N6S2o1Z2g1T055MURKQ1BVSjBBR2JvM3hUUkVvd2lHNmZuTnk4aTRlYUlIV3d0bWFrdDNWaU9tVU54VmE0R1FBZG9tSXZrU3h0UUJZd2dqTHQzV0x1S1V5ZTNKVVBsMzZVNjFVYWhlRU16a1J4cnRoNUF0dG44ZXpxUE9XWlZDVUpIWmYxek1qTjJodXJFYUJYbnVqTUJZQ2NLRXZkNHVRcnFoNDZWZ2Z6RVQ5b3lQSXpEZzNNdnRDdmtGQmF0NHFWcEo1alFUWFNWSXdGZmFjaERtLVExNVF1dm1VSEJsdDVwUDBlbUFFbjJwOFNzdEUwelFR0gGLAkFVX3lxTE9JckJlaFM2SDJfQVdoOUxDckhacDNsN0VmMGE1ZDhnQU9VVXVDN182RjY3UmxFUDZMV1ljSmEyUmhtZ1psYWpxczFyaEQyRlVzRGJzanM4dmVLdnllTHI2WUg5c29oV29hcHRVUGpYNTh2cE5IZ0ZRWDJkc2p6d21UNTZwWWFaS2dGZml4Tms5QVhqNXA4QnZVZ0VTUzYzcmZwSVNmZGxURGJWMndEMV9QRXNtVnlvS0ZHbmhBbFhKMEMyaTIxLUk5MWVzV1hsdVUwaWpreTNyVmFvbVgwbmsxVjd4dU5hQzBOb2N3UEd6M1VpT0dZY3RPYm9WUkxOdTM2dlVSelpzemVGOA?oc=5",
+     "published": "2026-12-10T17:41+09:00"
+    },
+    {
+     "title": "Rhema’s alleged assault: Amaka Jennifer issues serious warning to hairstylist",
+     "source": "Legit.ng",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUGdWOG83OFA4eXg1OFpMRGczZ0VveFY5cWh3dUR2Q2V5TGVUYldpUjZVU3QwRmNwM2JYVmwxVnExaF9QcU5ZMWg4d0VhVmVxTU1kNTI5YU1saHdtQjF3Wk1XOVQwMGdLZF9DQ19ZcjJRcDEwV2FrVG9RRU9DOE9DNjRHSVBDbk80d2ZTeTg5VzlRYkd4aGhxZVFWOFFmdk1ZNnIzZzd0bDN2TDNaaXdwQlhBNzRyb1BtN1E3OWV3bDdSaWJVR21SeDJMb3VFS1k?oc=5",
+     "published": "2026-12-10T17:17+09:00"
+    },
+    {
+     "title": "‘You Can’t Just Call the Police on a Customer’: Maryland Hair Salon Threatens to Call Police on Angry Customer After Alleged Botched Haircut",
+     "source": "The Nerd Stash",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOTRLRHFKOFFhaHRlZWRRSVVZX2lQNzBtQmJCT1BLS3p5NG1PQmRYSHRlVXlhX2xFeE5WajdkdnQta2hWaFBHc0NPU2QxTF82aUEyWldEanprWnA3SEJFclljRldzcXpBeEVNTFNHeEZKanR4SHVVZjBReWNPbXhPaXh1Q0c2UVEzdWdzTnpyZzM1SlRldVlUN2l1Y29SYTI0VW8xYVROMXFLTldORk4tSnAzbDFpa1Fvb3B0YUNwZEZmWWtmN185bnBDQ0lGbXQ0d1E3VmRYQUx2RUstX0NTcVFvckpfcG1xcHFfWW9rRUIyc1Ra?oc=5",
+     "published": "2026-12-10T17:00+09:00"
+    },
+    {
+     "title": "This Drugstore Hair Gel Crème Tames Frizzy Postpartum Hair in Minutes, and It’s Only $10",
+     "source": "Real Simple",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdmU1S1BuMFFLam9LQlZ4UGl1NUxqZ3ZkR1dEN0xHNm9yWEpndW9qb1RsWklyV3Bub0JlVTB2MmtWMEtucVNXbDFEU01UVm1sb1phakpsQ2xtZ3JVVnpROGJveEI0TGx3c0w2YjNwUFVoeG94ZlpzMGo2QWxIemZhV2NjbTNXZlkxZnhUUnhR?oc=5",
+     "published": "2026-12-10T17:00+09:00"
+    },
+    {
+     "title": "Good hair days start with Goldwell at Aura Salon",
+     "source": "BusinessWorld",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTVhscnNKRlNlb242eGJyaGVKZmVFUjJxbjh2ZlliQUtfQ21vZ3BaUXpOajhETFNIc3RFdXZiRk5FT2hpVTR4Z1RSaUNGRnpTSnVlNm9LcG5qMnVRR0ZPSTR1TThuZTI2cTJXd18wUjNWTHI0QXNyZ1NvT2R0WDdmbEFVV1RXQ3JYUTVGYWxNWTZIMzEydlh4cGpXMzQ0cE1QRUI1Qw?oc=5",
+     "published": "2026-12-10T16:49+09:00"
+    },
+    {
+     "title": "\"It Is a Setup\": Harrison Gwamnishu Reacts to Apology From Hairstylist Christian's Family",
+     "source": "Legit.ng",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUXZiT1dJM3Z6MnVYSVVzNFBSN05UNTlKV1pmZ3NmV0VWRFlKRXJLX2xCWG1udHFtZ0xoZHVleHVxSnlKWk11dk5ZcXR6bk9qYTljWURQOS1HWURhcTRVR0owblZyTmxKcUdyakFvVE5iY3ZnMC1tQ3F2RHhUcGRnQk1PQl9yM2U3ek9LbkdfbnJqeTJPTHN1VDB4UXpxbmRsMl95NXNuV0thZEd1RFJYQzJkN0doUDJDLTNRQ3IxTmpXZTVia2Fr?oc=5",
+     "published": "2026-12-10T16:19+09:00"
+    },
+    {
+     "title": "Zoe Saldaña Debuts Long Blonde Hair for Magazine Cover",
+     "source": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOTkl5dUJycWZGeEVER1RNQXJGWnJJb3BpNHVFSTN4YWNRWXZscGpjZllrMG0wd2czbHFQdFB4ZURja21tMkNFMGk0eDBLYkxNREY0X0FMRXBSTkZ0MjNZV3VzTHFFbE9GT003d0ZDYXdrWWM?oc=5",
+     "published": "2026-12-10T16:07+09:00"
+    },
+    {
+     "title": "Zoe Saldaña Debuts Long Blonde Hair in Magazine Editorial",
+     "source": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42QVNCQmV1Q0ZhVGowOUxoOGdUVEV2RnFUUWpBaVR1am9mdDR1WEMyQmtKV3E2VzNsaUhOX1dtREp0WlVFM01hdlBHZGt2NUU0ZHRIVW5qOFNERkZDamxfN25acm1WYnVmSDRLdzJkZk1hMm1Y?oc=5",
+     "published": "2026-12-10T16:06+09:00"
+    },
+    {
+     "title": "Elite Hair Extensions Combines Custom Tape-In Applications",
+     "source": "openPR.com",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamU0QURscTZlb1RNclRKdFA1Y1N3cEVKZHRIWEJ2ZWg2MVV5eEg0cU93TG5aTFFBcjNnUFU5dmpDaXFBcGJQVzJ0YU9meHBOX2RqTEl6azI2a0g5VzEyTlNBUkxQNURmbHRBNHF4RUYzYmhjRWhtaHhocl9nX1JlcjNhYVplQl9kWE40QURwS3lWdmFBNURhRElR?oc=5",
+     "published": "2026-12-10T15:59+09:00"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "name": "트렌드·스타일",
+   "items": [
+    {
+     "title": "North West Debuts Platinum Hair and Blue Contacts in Switzerland",
+     "source": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMTEV1UHNyNDhIYnh2SjQ3dFlvWGJRMndmc2xBdUZ6SHRxSE5tMTZTMzRTc0FTSUh6b0NMWDdTWEJvb296U2VqTmVuYlVkSWVuOFJIay1rb3FqTVhJMTVkS05HVWhRS0pn?oc=5",
+     "published": "2026-12-10T17:10+09:00"
+    },
+    {
+     "title": "Is Taylor Swift pregnant? Stylist’s clothing requests and hair colour change fuel speculation",
+     "source": "t2ONLINE",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbUtOYVZlYmJ2V2tjVnY3ZjJlU3BuUmNjMW50VU1BNURVZ1B2eC1pUkhkTlc0TGE4MXIwVnQ4cEJwTkhqM0dyaGY2TnpOZGNndkJtSW9HbUNIbHY2MlNrRm5vRVNqQlNNOHMzblNxMTJyOVBnaW5BVGZiMldaUEk1bEVQYnZ0UzdJMjc4SWVvZzlKc0JfN1VrM0JOWXpTMENPUHEtaWZ5dEZuZlE0blZIZTFhcUNEU1hpOVdlc3I5emk1M0pQX1Z6UldLNTc2WDdjYlBv?oc=5",
+     "published": "2026-12-10T15:32+09:00"
+    },
+    {
+     "title": "Here’s how to match your frames to this season’s biggest hair trends on Opera Lane",
+     "source": "Yay Cork",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY3dfUzJxNjc2cDlvRGx2VHV1eGIwVFNVMjIyUzYxaHdzSktvMC1lNjdVT2pjNG92WXRrcnEtbHc0dXE2bVZMUUN6cDZGVFNOZEZ2QlNrVXZuR1JUTkxmY3VQZm9TUUtZajZpMlBOb1JmeC1FdEhjRk5jQnYwalptdVZMeGVleGNfMnA2dGxhR2NXZ0NxNk9jUUZKZFgtN2UzVldqZlcwcw?oc=5",
+     "published": "2026-12-10T14:33+09:00"
+    },
+    {
+     "title": "Hair Gel Market Forecast to 2035: Premiumization and Clean-Label Demand Drive Value Growth",
+     "source": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0t3cjRCQUFYVENHcWVTUGZqWjlxUHFaTkFsZE9iNmRNdXl6VmI1OEQyQ0VLdTdTdTM0Y1o4dlNaTnZrZ3pLZGpnd2lzeVhOZWJFWERkS3FmNWFoMTdONWlEakp5bDFHVFQzYVJzOE1oZ1VuTUZXenJUWmt4elNybXhkQ2hnUWl1Y3I5SFR6VTVYWUF0VVpyWlpBOHhDSlM4M0txQkE5SDVBa0dOR2kxZnAwcGNwOVFqakQ4?oc=5",
+     "published": "2026-12-10T13:51+09:00"
+    },
+    {
+     "title": "When Gaming Inspires Haircuts: How GTA 6 Is Influencing Real-World Beauty Trends",
+     "source": "InsightTrendsWorld",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekpHcHpYRTZrUVhUNW1JcGNsRlV4R3FtcXdxRVJIYkZzcEZuR0UycWFQYjNSMkUxbENFS1pWSkVqUkFZal85YkFybUhOTl9VbG1KRlN2WkpnbThOUXhTZWV5c2Z3Q0hNakhmaUVsakdiSWlEUUM3Uzk0azI5aWREVWRUSVI3TU44QlBvSUxFNmdIc0x6akVBQUpINlNVTkxDSERWN3F3eHlDZ3V2a2RtNTQ5MzVucmxHcUNr?oc=5",
+     "published": "2026-12-10T10:29+09:00"
+    },
+    {
+     "title": "Rechargeable Hair Trimmer Market Forecast to 2035: Premiumization and Hybrid Retail Drive Forward Growth",
+     "source": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNalFyaHBnUWJxUkpNemRwRDQwNy00ZGFrTldkTzIyRFBhUldmUXNzMGRQamN5TkpLMVpUZ0l1d1dRWEJ6RVBleXZaZ1o1aTR5U1JDSGdSSndnNHVqUjJrV2t3SHhuVVo5WEV3ZUVnZWdDSUlKM1hWR295LXhmVDV1ZmZ6YzV0VS1IM1pfNGZSU2tKY3cxdzU5WGVfWEtlMi1JUkFLdmVYMFpWaFNObGJqOFVwenotWUowOXFiUUVGSXdkQWpCZUVodm9oRE9Ddw?oc=5",
+     "published": "2026-12-10T09:41+09:00"
+    },
+    {
+     "title": "What Is 'Hallmark Hair'? 5 Trademarks Of The Signature Style & How To Recreate It",
+     "source": "Glam",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpbGpuTk40bktkRzZtVk85eVBnRGZRM2Z0S0t2T3dHaS12T3pvdDRYWGFhXzhuVk9WNGJXeFQtTVFkM2FWbDZLNl84bFZldUpaZVdNZExNZWpQUDVZcFBVNXcxTzNYMFdkVU5uWFZoRUc2SnBSTXRQX1RmVHV1QlU?oc=5",
+     "published": "2026-12-10T06:00+09:00"
+    },
+    {
+     "title": "Rechargeable Hair Straightener Market Forecast to 2035: Cordless Convenience and Travel Demand Drive Growth",
+     "source": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0IzaTYzbmpwM25XNVlGUUx3YkpBdEUzYVRWVmVBbXh0bjd1TnFXam9LVWZFcTdzY3UzaU5jTUN4cXhNX0U3endoc3hQSzFNa3U5X252d2prSHVWQVBCX3Ffa090UDhVXzZROEF2NVlWYmxQQWE4MjhGU01Ud0RVaVB0NWxWdkxyOEFlc3pfcmE4OFpTYzkwTmtubGFtejNDbnZPREZMb1ExUXRMQ2pwanVab0JOT1o0TzNWN203M2thZWdnNjJZdTVsdG1ub1IxQmc?oc=5",
+     "published": "2026-12-10T05:46+09:00"
+    },
+    {
+     "title": "From Fabric to Hair: How Plaidstruck Is Blurring the Boundaries Between Fashion and Beauty",
+     "source": "InsightTrendsWorld",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGdZTnZHSEluaHBCMHJ1d1VhREhsUy11NjNNWHR6czRKaUhTaWdhV2pCZDg3ZjNnNXU5NHpaNEc3a0lUQy1NR09fc1FIZVRLaEl4QlMycXMtdzdDZnUxRTk2UWk2QjdTUGVMdmcxRUJYNXdTSTZseHRLemlnLTZCbHp4Q2hLbEw3MHpKTEhlX2VHRWRUWWtnQmowUVFSZUFSYXgxLXhuU3NYSGNCUmZzYm51RVZsMlBhMTdoVi1vVndLdlB1TWtSZg?oc=5",
+     "published": "2026-12-10T04:24+09:00"
+    },
+    {
+     "title": "Dyson’s Nural hair dryer is at it’s lowest price ever — it’s even less than it was on Black Friday",
+     "source": "NBC News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHlrVEtUaFg1UFd0blFrS1AzNldZSWVadTJGZmtXajdqekZoeHRFRkFZeFB5U29SVDZhd0ZJNnFfcl9CQ004RGhOZzBLMU9GZFpxdEwtcV9jZS1RdHFLbXFIQ2ptYk1BNkVxMzNWSnUyVnI4dHdUS2lXWldJR0x3cy1Da05YeF92a0VjQ1k2X3AyLW1wYlc2R2tB?oc=5",
+     "published": "2026-12-10T02:45+09:00"
+    }
+   ]
+  },
+  {
+   "id": "product",
+   "name": "헤어 제품·브랜드 소식",
+   "items": [
+    {
+     "title": "Hair Perfume Market to Reach US$14.5 Billion by 2033, Growing at a 5.8% CAGR | Persistence Market Research",
+     "source": "openPR.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOczZkTVVmcEloWmxkMktBUWE1eElDWTZHZlBVVTI5VFhYZFFIQjR5SEF0b0dzcnpDYTZiamFmY3d0cTE4RUlLVzlLOFlHQV9kNHdhODdzb08tODRKN0t5X2prWXhLZjZnaGtvWF8yWHc5bS1PU1hDSDJqaXZXY2JpMUZ1SktCRXhmM3pOWmFLcHluWGpyMGZZaHhfSGpPdHdv?oc=5",
+     "published": "2026-12-10T15:55+09:00"
+    },
+    {
+     "title": "·서울을 향기로 기억하다…서울시, 어노브와 헤어케어 제품 출시",
+     "source": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wSk9xamxrdV9TR0JhdXB6UzdnaFcydUNtZEp6SGpSellLTnE2WFZtRkhkb0R2ZGZucnVKTXJCSlM3TjNLREpxUDR4LW5ZSlVZdlN2ZmJLMkxtN3k5UE40Rk1odHBwQ3JZVTJXc0Zn?oc=5",
+     "published": "2026-12-10T14:17+09:00"
+    },
+    {
+     "title": "Goodbond Lab Debuts Five-Product Hair Care Line, Expanding to 1,800 Target Stores by January",
+     "source": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUl3NGlHSW5qekQxbXlxOW9RTWRJOVRoM2lYS0pwMlpneGV2REdpYzRlOGx2N3VaVFkyNXVFXzYyMUstalRfSmQ2ZXhjTER0SG1fMGtraG5fSXd6UE5SUnVLX2FqcU90amJENVktaDJhQ3MxSTFPNVBIa0NIT0o2SA?oc=5",
+     "published": "2026-12-10T14:17+09:00"
+    },
+    {
+     "title": "Doctor-developed Hair Care Brand Goodbond Lab Debuts",
+     "source": "WWD",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONGw5aG9wNF93c1JzRDcxTUJyOGJyOVV0bDY4dGdCSF84YUdrUDFGUEh5OG9NZHBzUHlld0o0Z2dCQnVkS0hXSDl4RzBiaWVva1hZcTlGSWp2b0FaY2RLSE1uVVVtaEVnUW80WnZRZUoxMWdaX2V2WW02QmlFbnNyM1N6OVVpT0FacFhDcEw4RVV6RGc?oc=5",
+     "published": "2026-12-10T14:14+09:00"
+    },
+    {
+     "title": "2035년 헤어 젤 시장 전망: 프리미엄화와 클린 라벨 수요가 가치 성장을 이끈다",
+     "source": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbGxDTWxSVkxBQXVtQXdMdFpaQm5mOFE1M0R1QldGanA3Q3UtLWdObldMX1JSTzBmTi1ucjZCd1A4LUlqbXlMcUQ3dlRKWnpSTFkzSnZENmxnOS1ZMEVqVFgwbFpFLUZkRmZuY0FQb05OMXUwblBmc3hKajFtMWxwWTdzV1k0TGZodC1XXzUtdnNLMi1MWFVrNDhHSWp5STZrcnd5czZMWU1oZzFvMU5peFZFQ3pLODV6S2Rfc0lscw?oc=5",
+     "published": "2026-12-10T13:51+09:00"
+    },
+    {
+     "title": "변우석, 왁스 몇통이나 썼나…만화 캐릭터 같은 헤어도 완벽 소화",
+     "source": "뉴스엔",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fYlpuVUh0MHRfaVhSQk91Sjh4aTJQSXQ0bUhxeHF4SEk0ZzNIU0lLTUh3OFVBdVZ0VHo0MjloLUtPajAyTHFWeHBjSzh3SHlPTlJtS3BpVWFSUGRKVExtTGdpX3plaUNXaEpGYXQ1XzBoSUpZemJ6aDV6TQ?oc=5",
+     "published": "2026-12-10T13:48+09:00"
+    },
+    {
+     "title": "21만원짜리보다 5만원짜리가 더 잘 말렸다…헤어드라이어 비교 결과 '반전'",
+     "source": "더파워",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vWThNdEpXcWVQbnVKbm01cEphZ0c5YWpFUXN4cS1Dd2VlcFJrNXJodXhkRWJUSnVVeXRiWnotOE85WDBwY0JITXpXVmVTS2FpV3d2YnpkY19JT3FiTDhhOUJLTDNZYjViN1JYbF9OSDNvRkxYTjBsT3FrTWU3dw?oc=5",
+     "published": "2026-12-10T13:48+09:00"
+    },
+    {
+     "title": "리안헤어, 관악구 남현동에 샴푸 200개 기부…'희망온돌 따뜻한 겨울나기' 동참",
+     "source": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lN3h3RVlpVHQ1bUdTOGZVc0s2Q0NZVmVhalR6d2N5d0U1eGF3TjVoYzJXNDZiQjMyQVgtTzJ2RXlFUFVRc1RlN21qNl9mT3RCTER1emx1UktGSklvdzNldWhUTTdXWFRub3h4TdIBckFVX3lxTE83WW1pS1pnY3hBcTExVi0teG1UM1lMYW52Sk9JNi1WaGhvMUFHZXczeUVlbzc1YWUzWXVlUURwd1U4RHNyaFZOZ0FBNVkwRG9TTWdraWkteTNuQnVhTElmREx3Z2NlRnZXdFk1V19Ga25MZw?oc=5",
+     "published": "2026-12-10T13:12+09:00"
+    },
+    {
+     "title": "헤어드라이어 가격 최대 4.3배 차이⋯ 건조속도·소음도 제각각",
+     "source": "브릿지경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xMkZIZVk1Y1BZQmRXX004bUcwRUcwbWJyYUZhYWk3cUNYVDg3SnRwOHd0UlduUHJ3bDR5OTJJZk9zUFBXRTlMVG9nRWZsckJrRGVzbTNFdkVSUQ?oc=5",
+     "published": "2026-12-10T12:55+09:00"
+    },
+    {
+     "title": "2035년 헤어 볼륨업 스프레이 시장 전망: 프리미엄화와 임상 효익 주장이 성장 견인",
+     "source": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOGkzSVJrSHVvVTJGN084Y1pPWGxWMmxJLUdxWDVhNDhRaFBvSjBTSm14YXZabklnazVMR0dVRm00VDU1eDJFNy02U19GZGw5V0FIdmNvaVEzUm9scmVva29XOWIwZUw4V0dvM0Y2MnlrRld0OFdZQ05nUng4cTlGcEFkamR4eG5FZnhJdnNQa1owejdGeExRRG45cVBsRmswaFJ0a3ExWldZeFRrN3NURlhyRzF2cGJrWi03Q0wxLTdwYTJM?oc=5",
+     "published": "2026-12-10T12:46+09:00"
+    }
+   ]
+  }
+ ]
+}
