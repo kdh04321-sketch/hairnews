@@ -1,0 +1,271 @@
+{
+ "date": "2027-01-01",
+ "updated": "2027-01-01T11:28+09:00",
+ "total": 40,
+ "categories": [
+  {
+   "id": "kr-news",
+   "name": "국내 헤어 뉴스",
+   "items": [
+    {
+     "title": "박보검, 미용사 자격증 준비하며 메이크업까지 배웠다 (보검 매직컬2)",
+     "source": "스포츠동아",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsWU1QNUs1SlpESEZsLVUxZm5MdE5KeFhrT3JWWTBuUnRfZmZhaTZfa3lKZDNuZFRNTWV3cTFSaXI0UEQ4Ym9Rak1WcHFQdm02V3JkVzJ4dHF3UEtvY21wdHVaamNpWmRHeEQyVWR3?oc=5",
+     "published": "2027-01-01T11:20+09:00"
+    },
+    {
+     "title": "박보검 미용사 자격증 따고 메이크업도 배웠는데 고경표 음주 논란 날벼락(보검매직컬2)",
+     "source": "뉴스엔",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PZF9MRXdzdURqTkVEcjJ0RF9vWEw0X1hLZThDOEQ4aDd4NVp5Q0ZFVUNkVXo1YnhHSGk3b3ViSXhESm10Rnowbm5KZ1hNejJWX0dyWUhnUlFlWGRGcWJFajVrLVRuZ1dkeUQwcVlRNXJzUWdRbGVneW5kZw?oc=5",
+     "published": "2027-01-01T10:18+09:00"
+    },
+    {
+     "title": "박보검, 헤어 넘어 메이크업 첫 시술…’뷰티 올라운더’ 도전 (‘보검 매직컬2’)",
+     "source": "MHN스포츠",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11YU52ME55dG96MGpseGU3bktmWU9rTkNyQzJjOFFuczJzX1RlcGZNX0tQd3dZamtFT19MWC1JM0tNNW53TmxGbUNYdXpCM0JBcDNnalNiaVhzdnJEeEU1eVlORQ?oc=5",
+     "published": "2027-01-01T10:13+09:00"
+    },
+    {
+     "title": "엘라스틴 수티컬즈, 헤어케어 신흥강자",
+     "source": "주간코스메틱",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMnJLWUpfNXVXTWQtVHhIMWtVMDlRRS0zN0xFd1lXQzBRb1I0RVhkTGw0V3UxWTlkbTRtOVowVDI4QXhMMUw5V1Zvb3NtalBId3R6ZnhsMW85SUYtT2NFR1BkNjJSU3RQQnNxTURn?oc=5",
+     "published": "2027-01-01T08:41+09:00"
+    },
+    {
+     "title": "얼굴형별 헤어스타일 눈길…각진 얼굴의 답은?",
+     "source": "JTBC",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zZTk2SlBpbjFhRkF6b2h1TlZaY1RCd1FkZHVyRkFOanVrSk9rckYyZDdDVlcyemY1dnhsaVJQNEczOEtCTEJKMkw5SEh3V1daV1JIZQ?oc=5",
+     "published": "2027-01-01T08:18+09:00"
+    },
+    {
+     "title": "헤어스타일 | 대항해 인벤",
+     "source": "인벤",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkNtWU8xYnRqa0xUeHVFd05fWDYxaVhhbEw5QmpDRDhDcVFwWEZidWxmSXdMR2UwV3VpR0RQbjc3OVRDQ3dwN0VRQ2o0UnRuU0tvMHlTTTJBTW5sVjdLSTdidnVUNHdIbXpodG1hUkoyMDJjTHh4SWxDQW51WHpfQi1ldHdjRG5yeDl3UVZIcnpyZU9XVHNqZVpEbGVPeDRMajByQ1ZYNHdkLU9m?oc=5",
+     "published": "2027-01-01T02:44+09:00"
+    },
+    {
+     "title": "유닉스 헤어 드라이기 UN-A1690 접이식",
+     "source": "판다랭크",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9fd0ZsMGVnSHZlOF9WUVdRX2tSa0J5VTJGajdSTG1TdzRkbDNEckpIZWNETi1wWW01WUFoV0RneUpBX1FoaDRB?oc=5",
+     "published": "2027-01-01T01:27+09:00"
+    },
+    {
+     "title": "[포토] 손나은, 복고풍 헤어도 소화 하는 예쁨",
+     "source": "조이뉴스24",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqQkJXWGt2ZEZpLXhiRXVkSUJna1d0MWphcnpBQktJLWQyeGpqMHFlLTc0R2M0SHF3REhVZkMxVVY5bVA2Z2JsMjNkM0tmaUE?oc=5",
+     "published": "2026-12-31T21:30+09:00"
+    },
+    {
+     "title": "LG생활건강 엘라스틴, 프리미엄 헤어케어 입지 확대",
+     "source": "현대경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ySTNOd0NjVW03OWxVWnZPVUVCSEl6c0FkZUNtQU5hbUVxaElERVV4VHZVcGtwZXBQRXY5dEp3azZJZDZYbkR0VFEwUkpFRGUwNFo1Z3pRVWViY2dJVEkwSHRXU1ZwNnfSAWtBVV95cUxQWGZtNmFlS3FWSXZsNWVEWWZBVnBKemxMOUxQaDJFcWRacWtRblpkNVYycW5DUWVVaUxUdjFoMmdqNVhscWViZ2oxZEQ4c3p0NG12YmxaNVJBUkxMMVdqZlpGQ1ZGblB1QW92MA?oc=5",
+     "published": "2026-12-31T21:27+09:00"
+    },
+    {
+     "title": "손나은, 클래식한 레트로 헤어",
+     "source": "스포츠한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nQWwyeEJvZ3Z4MnBOTGVmVnhKZlZ0U0s4Q0g5SXN3RDJvZEN5NlVvSU5yRThOeU94Mi00RXU1OWJoRGl5NmRzaDZ6emh4c05KYUp3T2N0dlpYTXpRNUtyLXQxa2h4RWRFRFdKaUxYSUPSAXRBVV95cUxNd01LYllld2o2MW9oY0N2Q0VzcHo0bVBpVGdVU1JwcDcxeXhWR1hlZWVhZEFyT0RxVVAwRnRDZXIyNnB4ZjU3OVcyOXNDNDY2b3JZX2s4X0lHSC16NzhHUW5QUzh1NlktVDM4VTk2cm1RX3ZCTw?oc=5",
+     "published": "2026-12-31T21:03+09:00"
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "name": "해외 헤어 뉴스",
+   "items": [
+    {
+     "title": "Lizzo shares her hair transplant—and a love note to her hair",
+     "source": "Digg",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pRGhoSWhJQ2lZVHl4U3RUclFCRFVjSl85QkNFSTJDWWJ6U2w4a1JacDRTSWVqNno3cFZidE1ZYU1KZWtqdkxZOFJ6dl93cEpr?oc=5",
+     "published": "2027-01-01T09:37+09:00"
+    },
+    {
+     "title": "Cliff Vmir put $5,000 on the line. What top stylists had to do",
+     "source": "Rolling Out",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55V0dqUktGclktRnJTY3pJNzVNWXlxZ3poOWNrY21oMW1mU3JJejktVlUza0hXM2VIcTJxUkhrclkxMzhkdmVIWkc4d21kMmNVSnQ0WHk5UlBFQWxVRkNJWUUwM2NRLXhkcVFMZWVDZ3diNkU?oc=5",
+     "published": "2027-01-01T09:26+09:00"
+    },
+    {
+     "title": "Absci eyes endometriosis study launch alongside more hair-loss data",
+     "source": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUGVGd2FuSTdlWkFQUUd2TUV5aVBOSE43ZXNkSXJWUU9fOWNkLThjQmM5a0lrcHR1LVE5SFRkTFd0SEQtY0hObzh4VUM5Y1JRVGh4TVVTS3RHNUxzOE1UZ2hLTEZQX2xuc0U1eVJnZEpueUZIa0tUZEM5Ml85MElGUHd3?oc=5",
+     "published": "2027-01-01T07:26+09:00"
+    },
+    {
+     "title": "New Year inspiration as Maryland beautician grows salon",
+     "source": "DC News Now",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0IyVC1BdTQtMkt4eTBUZzVHcC02Q25DRUJjUHlVVGl5ZE5hQ2tJRWFSYXQyQnFQcnFKX0xDMXZEOWJBOTdNVUtiUHBWczlnbVBGdC1UZm9fd0JKaGJWOGJhaWo2dGZqWDlFdmZsaEZWOTRqUDFBcF9OSjllLWtmYmVkenJza21YQ0JnQVVPWHFvS2k5a2NxWWF4RnF6dVBUZGlBMllzdGhkUDE1TERTcjZ0VlFEcGw5TGp5VWJsQVBYWXfSAcgBQVVfeXFMTjJSWVBVaTZENWpPTm1hUjdIQ0xYb3JxS01BVGJBWmRkNkxvY1VrTzhGdTBISVlsMkk3dGhsVk5QMXc1SXgtUDM1MTFEWTU3eXJWZFBjSGR6NnlRYWV0d3NQSXJFYk1rZk5zWG44TTRFSkkzZE1yTkxscE5kWGtyaVpQaGNQd3VlOVI0T1gwd2pKQW1lYTVadHR5NVZSSVhLUEJWR3FpdzFTb0RkdE5pVmdNMTdfZ2xhckh4OEF0WUdQVEVpT3NyMDU?oc=5",
+     "published": "2027-01-01T07:00+09:00"
+    },
+    {
+     "title": "Dr. Groot on Instagram: \"Looking back, 2026 was a year of many meaningful milestones for #DrGroot. And the best part? We’re just getting started! Here’s to a new year and new chapter in scalp-first Korean hair care with us. There is much more to come in 202",
+     "source": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDc1lBTWgyTTNWcGdhZVpseWt5RGNGNHEwZnhCZzBwR3pHQlIwS0R0QVhWQjJJWUZmVjk4?oc=5",
+     "published": "2027-01-01T06:25+09:00"
+    },
+    {
+     "title": "Community mourns longtime Alabama stylist remembered for generosity",
+     "source": "wvtm",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGlHeVRvQzJlMEpqM2o0V3ZSWXN0cnJpdW9DT1NtSmFKd21CUmMyNmVOUXl6UUdmRUt5d1AwMldNMkJDdUJkYWNwdUs4YW9YWTdJSlNRV3h5XzVMN01UcG02b29fb2Q0OXdjVzZVY0MxdnI0R0xjWnNXWkc0bzZyMkJVOVBLb0RPZm0xMDN2R2kxWVdSSmo0T1JfUQ?oc=5",
+     "published": "2027-01-01T06:23+09:00"
+    },
+    {
+     "title": "Satori Salon to expand and add Satori Spa at Sawyer Yards | Heights - River Oaks - Montrose",
+     "source": "Community Impact",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdVdwSWlPX0hQdTFRSkpKQk5EbldNd0U0UGM5c3U3Qms5NHZnUUFuWG1QaTNkNl93QzJ4a1d3cnJMTndxQmF0dl9BT2ZWRzdoWFJzbVdFX2RWWFpaS0N1emdfbnZHeFQzeTlnSXhiMVRiZDZDMnVWYTFYajZIdmpfN1dfLVdLOTN2RE9TaUVaYmhGcDI5cjVZeHFYT19JMW9fX09kak81eEJUcGFVSGlNSEtFa0lmOXo0VUE?oc=5",
+     "published": "2027-01-01T06:07+09:00"
+    },
+    {
+     "title": "Influencer Mikayla Nogueira Breaks Down In Tears Over Hair Loss In Emotional Video Featuring BF",
+     "source": "The Blast",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVNpYmp3eVFkNDE1Qm9qajFVOTlVZzVDdUJiLWdFVy1tSEFabFFQaUNIMWtRUTZGQWlUUDVDS0VvbExQMXFYTE1Rel9GYmFwSFp3SGJqc19PYUo1RzVNbERNRW9aWW1CaEtyWEhFeU90VjJBTjZvYXU3djlxTXBfQnpHOHdSUVJVNnRMSA?oc=5",
+     "published": "2027-01-01T05:47+09:00"
+    },
+    {
+     "title": "Mother of Stefon Diggs’ Son Accused of Posing as a Client to Book Super Bowl Hair Appointment",
+     "source": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOM0hCNmZuUGJnZXhHLWJmU29JWlBpM0dNVHJyYTBUUWNTM2NnMUlLdDhna2txMUd2QzdHZW5aZnJMNVZSU1NaYm15MUxOV1dvaE5lX3kyb09MaFgwUFh6b1FFOTBVOE1XX0paaGFNb1REaUN6NjRiX3RqUTg3RExGVTVsbC1EaTdLaTB3Y0RxNTZUdVFuajhINzA4WjNXdHFsZE1yUWkyMDNSTU9EakxqQVVRSWVUZkJXUnZhdTZwSy0tVWFQSG13NXJmdVNEbUpCMmd3ZFdKTThYS1c0dnNmX1BUNlppNUFUTWY0QXRsZw?oc=5",
+     "published": "2027-01-01T05:45+09:00"
+    },
+    {
+     "title": "Police Arraign Hairstylist For Alleged Sexual Assault, Public Humiliation of 22-Year-Old Woman",
+     "source": "LEADERSHIP Newspapers",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX3dkQXd3WDg2YW5Tbi12N1M0dVYtcnlmdUY2MXNxVWRJQ2tYWV8xVlJHWVV0enZMdVh3aXZsSC03MUFYem9PVk4xTEI2UGpfV0txLTVmS3o4T3dYR29Yam5NZVVKMDVtZnVaM2VxSlI1MVotYVJmeXY1Tmgta2VvcWI4dHBocnBGbjE2T2RlUnVCaWJ5b0NvQVVzNkdRT2pMRlR5cktoWGdEUjdsQXNOSEJvcW5VRms?oc=5",
+     "published": "2027-01-01T05:42+09:00"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "name": "트렌드·스타일",
+   "items": [
+    {
+     "title": "The Top 2026 Fashion, Hair and Beauty Trends We’re Bringing With Us Into 2027",
+     "source": "Sports Illustrated Lifestyle",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFRyOXZhcnlXQkdkOG5KNnZsY0Q3dkhpMGhIeTdXSnRyd29qOEd5Y2JYZDk0eDNpZkdsTXRDeTJPM0VKRThOY2ZOOThfcHpidXFmR09lZW54V1VTaDV3cFZiazA2R0tiZWV0OVJmMFVmMnZLZUxMOFJYeTNnNkU1aw?oc=5",
+     "published": "2027-01-01T05:48+09:00"
+    },
+    {
+     "title": "Beyond Beauty Trends: Dr. Barkha Saxena on Building Trust in Skin and Hair Care",
+     "source": "Business Remedies",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0hoajdSUm15dlVHSUJpNTQzOHZxcndDUjRzNm5WWnVndHNwN2ppY0haSURCblVDLTh4T2lhMmthNU5uejNSd3RfTnI2QzF5Y2I2M2Npb0NqSlRtVGc1X3JLOGViZDhEMjVUalpOemVGa09kWnlUWWpqZXkxZVp2Wmc1Uk9ObXNoZnlYcC1HUzhrcklOa2dCWkRhZzVHQV9HS3FlM2VURUFPTEVNaF9zcA?oc=5",
+     "published": "2027-01-01T05:11+09:00"
+    },
+    {
+     "title": "6 Hair Color Trends for 2027, From Soft Copper to Lived-In Dimension",
+     "source": "InStyle",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94RGtmLVRnbzhwZWlwR2tKSWdUSGtnVnBvWGJodjVmd2dCS2pJck9LQnNjMGZRd2YwV0FmaUV6SlJpb1B2NFZxNUtLWm9wUWQ1UTNFNS1PbFk2T2RSZGVqbzNERGJ0dw?oc=5",
+     "published": "2027-01-01T00:40+09:00"
+    },
+    {
+     "title": "From Shadow Blonde To Moody Berry: 8 Hair Color Trends Set To Take Over In 2027",
+     "source": "Vogue",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TcUh1Sjdwam4zbkdLVnBEYmd1bEpCY0F0T0FzWHViVE12bF9iTkdEekJ6Q3JQNGtqcFlMUWYxZEVpdGVPODRBeFRQVWtrUnd3RlpBdHBJZ1FOV0JTSDFTOUJ3?oc=5",
+     "published": "2026-12-31T23:00+09:00"
+    },
+    {
+     "title": "DAISE Hair Care: Mix-and-Match Shampoo & Conditioner",
+     "source": "NewBeauty",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93cXdkVjgwRGpqMWhVX1p0NmJlUm1teVdnYWNSR2doMV9vX0doTDEwTzVpeldjYS1fWlI4RFZUZlZQQVd4WjhIcThfaVlaaGJhaGttVVhLdDVJeVJnNm9qaHlhNmNDWVNMTkZyaw?oc=5",
+     "published": "2026-12-31T23:00+09:00"
+    },
+    {
+     "title": "The Caesar Cut Is Back: The Men's Hair Trend to Know",
+     "source": "VMAN SEA",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONUdJUmUyaVdRZDBjckZTM2t0YXljTjd2NENJS3hhSFd0Ukdlb29HS2kzdWo5S3BsUjRBQ0tnc0VvXzF3Tzl1Ri16dDZvVk1pa1NjX1IwMFNzRzNJNTRzX1lhRHhKTVFZMzBmTEVES1Zob3NFbEUtNjVHR3NCMUVsdTJxQVl6SU0wZmVXYmlRRkVJVjc0?oc=5",
+     "published": "2026-12-31T22:22+09:00"
+    },
+    {
+     "title": "Summer hair trends: Hairstyles and colours to look out for in 2027",
+     "source": "KAYA 959",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVVBiSlFRa0lXVTdERVdDX2xjVzZhYk9xVnNqc2RJeVB1TEdEX1AxWG1mX3dhaEFac2piYWpNZU5CYnBmcjg2NW9adUlkZnBvTXM0bzBUa2V0SGxKc1VEQlZnVUxIcGt5aXBxcTFucHRwQUl0YnpvRUdkcjBKUENLUXdBbzlWeGZuRWxWbFAxTWUzNl9pdFp4STJFS1MwWExPLTNEYQ?oc=5",
+     "published": "2026-12-31T21:31+09:00"
+    },
+    {
+     "title": "I’ve Never Dyed My Hair Before—2027 Hair Color Trends Might Change That",
+     "source": "Marie Claire",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4bUZyTk9CakI0UzU1SEsxaXBicUQ3RFNSME5aRU1mNW9uSDNGeXpyMHRLUm96SlhSVUtmYmJCY2k4ZldSZFVvRExURmZFR0hzcU5DaWxlR3ZpMUpDNnhWR0UwQUp3VG8xM2c?oc=5",
+     "published": "2026-12-31T21:00+09:00"
+    },
+    {
+     "title": "[12월 네이버PICK] 최다판매 스테디셀러 JMW M5001A PLUS PRO 고성능 터보 항공모터 헤어 드라이기",
+     "source": "판다랭크",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10cW1NSC1IN1pqVzJobmFSNmhFRkd2NWw1ZE9EUGVqd2NfVy1RRktYcE1ETzIyeXYzLS1qMkFJSlluMnhvTDZJ?oc=5",
+     "published": "2026-12-31T19:58+09:00"
+    },
+    {
+     "title": "7 hair trends you’re going to see everywhere in 2027",
+     "source": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeU4wd1RveG1HS1NFa3NET2ZVUUpaQTlIQWJ1b3FjaFRhRXlrekhnUlRmYlRPbndXMHo0VVBTVlAzOFdReTlpUUxQbDlVZWItRzJwUjF0WjZWZHVIb3N5UzhCRTJTOFhHV2pyaHBIbEFEWndhR3ZGRlAtdGo5U3JOOGdLRk9GQkk2dlRZSGN2N295UUNTWmptREh5VklCV1hPeXJ1cVlRQzdZTGIxUU1hdUp3QTVHWHRT?oc=5",
+     "published": "2026-12-31T19:53+09:00"
+    }
+   ]
+  },
+  {
+   "id": "product",
+   "name": "헤어 제품·브랜드 소식",
+   "items": [
+    {
+     "title": "Two childhood friends used $35,000 in savings to launch a hair accessories brand after spotting a problem",
+     "source": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNaGdzRm9TRWhhSG5HMW1kVUs2YTROVlNuYkRvRDFRZk5ZSGliZ19mVWdrR2pUNEFNbkNybkZhSHQwaDRXN0hETTVUTXViSlVjSXJJWDhsRk9nZjU4Y19jeDcxbEttQ1ktWlhMYnRJVWp2Nm1MdEVKY1ctaUtDLU9nOEFxNE9WYVQ2Rlpzek5NYkJMRkNhNnozREZjMGVNY2ROT0FiQjlRbDlIU2xNOXluMHlyZlF3TTBHMk9DNUpQOW1QMmZpQkhsNE5PRXRTcWVxLVRwTWpSZ2hsbnNYSi1tbXFUdWtJNDBsSjM4RWgzWnNiYmdLQWFKV2tVYkk3cDdFcGdUR09wMkFnWnhOYXVVd3VLNEc0SkdXNl8xdjQ0UGtuUHZCc1RUYWdvcnJnTWQ2VWxkUkdmR1Zaakg5Qi1BYU9YYlRfNWVYbVdaQzZ1MEJCdkdBWENtRWRVNnlFOGsySHYtU0xtcnMxRDhCak5DUF96ZkoyOFFNQXZ5aXpQSFdoWU3SAYgDQVVfeXFMUGlfZGZwa0JDajN6Sk1SRTd2WHZRRE1xNmt0NmNHTFR3aWtwTkRaY3k3eXJvdmhWUzlndnM1ZWFBczJYcm83cUsyU0tUWWZraEdSaC1lSEN4Q0xtbURPV0xnYk1zbzlwSUVtbVQzZmxqaEdIRklvdjJyTmotcDNIY1plczBUdlRtTlVDdEc5RlRicGd2Yl8wVk5JWV9iV1picm53cFNOM3dENWRpcHVrVkppSFp6UlVuQTNGU2JFSEhXVFlfU0k5TXk5dGhMdWhjZ2d2UHp1OUZoWC1GNThsNFJUcm9DOUtzZ2RCVW91S2JpX0JtRGhMTEpaX2hTTjRzaHpuX3o0LUhxanEwY1hUajc5R1FBMFJ6YXh6Q3dVQ0R5S0c0dG4xZTctT3RJSHBsNmtOSG9iSFFaOFdueGd2NWROQkRLSVpoeTVXTjhHLVN1Vkk4R1JjbWt4NDFBeW1QVVY4VGVOZTJMRW9GVHE5RHZjYVpyMllzQXZNQmtrVHIwQkpKOEhrTDU?oc=5",
+     "published": "2027-01-01T10:00+09:00"
+    },
+    {
+     "title": "LG생활건강 엘라스틴 수티컬즈, 첫 올리브영 라이브 성료…프리미엄 헤어케어 신흥 강자 부상",
+     "source": "나눔경제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rNnlnYXRtRF9DdG1KOGVuOGJNcHBxakEyekxjMlBIVUN0c0hsS0wtZEdTVXlhZ1FVVTdraS1MQldvQW1rTjR5MzVrSmtpM181cng2RFk3UDlWTDJMN1NIMGNuTndJMk41dkcwdA?oc=5",
+     "published": "2027-01-01T08:44+09:00"
+    },
+    {
+     "title": "Daise Launches Its First Haircare Range at Target and Boots",
+     "source": "BeautyNewsDaily",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zSXMtOEJlSFVudDg0enlLaDFXeWFscGdLdlQ2VEstRTVyNVluLUdkMFIxb3c3dzFYNXNNeVk3REZadVNNRXNvSlBWWV9ZWVd4X2drWG9UMmRZaHh2OGE0?oc=5",
+     "published": "2027-01-01T00:57+09:00"
+    },
+    {
+     "title": "일본 유명 헤어케어 브랜드 미국 전역서 ‘타깃’ 입점",
+     "source": "약업닷컴",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTXZXaGlJbmJZRUx6N1dkMjVDd0ZMbkRPeTJYR1VKdTZLRjZ5SlpMMnNocll0Q0ZtbzcyLU11c3BlR25pUmZUTTVkeThMS3JZWE4xelJvRkFjOURhSHVaZ1ZSQnR6cWUyZm5qY2RjZE16dVRfMnJhMnFnYU5NU25SNW12d0VkVGRNR3E4RnVibmxlMHBOTk1DWUF3QnRTeUp0c3pN?oc=5",
+     "published": "2026-12-31T17:20+09:00"
+    },
+    {
+     "title": "LG생활건강 엘라스틴 ‘수티컬즈’, 프리미엄 헤어케어 시장서 주목",
+     "source": "파이낸스투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RNGJranRGemtLdm5paUhzNmxJVnVIVEtzdk5UQVZKOFZHNXM1R21IR0RnbjhlRWVoOGJWYmNDUzRIeEFFNXg4X1hWbnZSWTV0Y1VOeEtCMTNIMVJ2elBITGwteE1QUTBoMVhBdg?oc=5",
+     "published": "2026-12-31T16:52+09:00"
+    },
+    {
+     "title": "LG생활건강 엘라스틴 수티컬즈, 첫 올영 라이브서 샴푸 1위…프리미엄 헤어케어 확대",
+     "source": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ET0tXUGZta0YtM1JlU01LYk41X3Boczg0N3M5TzZKUTMtQ2ZQLXVmMHhmSVVFX0hPN0FiLU9nNjh4U20wcjRsTEtzS25SaUNpVERCNVpFVmd3bHlac0E?oc=5",
+     "published": "2026-12-31T16:20+09:00"
+    },
+    {
+     "title": "'엘라스틴 수티컬즈'…고기능 헤어케어 시장 공략",
+     "source": "CNB뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MOHEwMnZMeU1PcUJZTUZpT2h4UnlBRzVDbTdab2Y5QlMyQXc4SDFKX3RycGlUUjZFMENGaGEtbHVHaFpMdjljU2UwR1FBVW15bHlXQnhMbEZGamNRUmZVWTU5aGJSQzh3SjFR?oc=5",
+     "published": "2026-12-31T15:13+09:00"
+    },
+    {
+     "title": "LG생활건강 엘라스틴 수티컬즈, 올영 라이브 흥행…프리미엄 헤어케어 입지 확대",
+     "source": "핀포인트뉴스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NU19DaW1hak93R3FKM1hfN29jWDE2Skp5dVNjVVk0b2N3bGJleVZUR0I0S0R2TUd0R0YwTWkwaFM5bmQ0TTRmY1lIdDBHTTJFZHVlSVo2bWhCQUxpcVp1dUQwMk5YYXBPQkdOYy1zRVllRTQ?oc=5",
+     "published": "2026-12-31T13:07+09:00"
+    },
+    {
+     "title": "LG생활건강, 피부처럼 두피·모발도 관리한다…'헤어 롱제비티' 주목",
+     "source": "이코노미사이언스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VYVl5Uk5NRWd4WjlMRHFSdnlVTVU4ZTlyWjcwWnJiaFJuVU1DT3lvb0VMMnA0YkJzN2E5OWRFS3cxSGViWDdFTTJPN1FZZmQ3elo1U3pwcFEwTi1mUGxDUS1XRFlSdzlWaHNrQm5qaw?oc=5",
+     "published": "2026-12-31T13:00+09:00"
+    },
+    {
+     "title": "[포토] 청담 jd헤어샵-jd코스메틱 이재동 대표, 기부행사 참석해 자리 빛내",
+     "source": "스타데일리뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oYnowTFZHa0xQTTUxTVZZcGVhclVnNlJrVDFJdm5kNElkV0xlZjZsQlpQY1BHakQyRlJFcHE3WVdGTWllVUthNUtlT0Nvc0p3Rk54UHBTVEM1UG9GSEU3aGd5OVhuYURXaG1qQ1RVRUt0ZU53?oc=5",
+     "published": "2026-12-31T11:45+09:00"
+    }
+   ]
+  }
+ ]
+}
